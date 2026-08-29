@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`filter item stock 1`] = `
+[
+  {
+    "Id": "1",
+    "name": "item1",
+    "price": 10,
+  },
+]
+`;
+
+exports[`it return all item with maching item name 1`] = `
+[
+  {
+    "Id": "2",
+    "name": "item2",
+    "price": 20,
+  },
+  {
+    "Id": "3",
+    "name": "item2",
+    "price": 30,
+  },
+]
+`;
